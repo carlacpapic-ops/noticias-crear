@@ -1,0 +1,9 @@
+{
+  "buildCommand": "vite build && mkdir -p public && cp -r dist/public/* public/",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.ts": {
+      "runtime": "@vercel/node"
+    }
+  }
+}
